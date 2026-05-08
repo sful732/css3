@@ -1,0 +1,46 @@
+body {
+    background-color: #d9ecff;
+    font-family: Verdana, sans-serif;
+}
+
+/* Titulo principal */
+#titulo {
+    color: darkblue;
+    text-align: center;
+}
+
+/* Texto principal */
+.texto {
+    font-size: 18px;
+    color: #333333;
+}
+
+/* Paso 3 - Modelo de caja para imagen */
+img {
+    margin: 20px;
+    padding: 10px;
+    border: 2px solid black;
+}
+
+/* Ejercicio 2 */
+.caja {
+    background-color: white;
+    padding: 20px;
+    border: 2px solid gray;
+    margin: 20px;
+}
+
+/* Ejercicio 3 */
+p {
+    margin: 15px;
+    padding: 10px;
+    border: 1px solid #555;
+}
+
+/* Ejercicio 4 */
+.seccion {
+    background-color: #ffffff;
+    border: 3px solid darkblue;
+    margin: 30px;
+    padding: 20px;
+}
